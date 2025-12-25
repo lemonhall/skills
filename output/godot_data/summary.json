@@ -1,0 +1,2009 @@
+{
+  "name": "godot",
+  "total_pages": 500,
+  "base_url": "https://docs.godotengine.org/en/stable/",
+  "llms_txt_detected": false,
+  "llms_txt_variant": null,
+  "pages": [
+    {
+      "title": "Introduction — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/getting_started/introduction/index.html"
+    },
+    {
+      "title": "GDScript — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/index.html"
+    },
+    {
+      "title": "2D — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/2d/index.html"
+    },
+    {
+      "title": "3D — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/index.html"
+    },
+    {
+      "title": "Physics — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/physics/index.html"
+    },
+    {
+      "title": "Animation — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/animation/index.html"
+    },
+    {
+      "title": "All classes — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/index.html"
+    },
+    {
+      "title": "Introduction to Godot — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/getting_started/introduction/introduction_to_godot.html"
+    },
+    {
+      "title": "Learn to code with GDScript — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/getting_started/introduction/learn_to_code_with_gdscript.html"
+    },
+    {
+      "title": "Overview of Godot's key concepts — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/getting_started/introduction/key_concepts_overview.html"
+    },
+    {
+      "title": "First look at Godot's interface — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/getting_started/introduction/first_look_at_the_editor.html"
+    },
+    {
+      "title": "Learning new features — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/getting_started/introduction/learning_new_features.html"
+    },
+    {
+      "title": "Godot's design philosophy — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/getting_started/introduction/godot_design_philosophy.html"
+    },
+    {
+      "title": "Step by step — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/getting_started/step_by_step/index.html"
+    },
+    {
+      "title": "Nodes and Scenes — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/getting_started/step_by_step/nodes_and_scenes.html"
+    },
+    {
+      "title": "Creating instances — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/getting_started/step_by_step/instancing.html"
+    },
+    {
+      "title": "Scripting languages — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/getting_started/step_by_step/scripting_languages.html"
+    },
+    {
+      "title": "Creating your first script — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/getting_started/step_by_step/scripting_first_script.html"
+    },
+    {
+      "title": "Listening to player input — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/getting_started/step_by_step/scripting_player_input.html"
+    },
+    {
+      "title": "Using signals — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/getting_started/step_by_step/signals.html"
+    },
+    {
+      "title": "Your first 2D game — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/getting_started/first_2d_game/index.html"
+    },
+    {
+      "title": "Setting up the project — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/getting_started/first_2d_game/01.project_setup.html"
+    },
+    {
+      "title": "Creating the player scene — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/getting_started/first_2d_game/02.player_scene.html"
+    },
+    {
+      "title": "Coding the player — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/getting_started/first_2d_game/03.coding_the_player.html"
+    },
+    {
+      "title": "Creating the enemy — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/getting_started/first_2d_game/04.creating_the_enemy.html"
+    },
+    {
+      "title": "The main game scene — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/getting_started/first_2d_game/05.the_main_game_scene.html"
+    },
+    {
+      "title": "Heads up display — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/getting_started/first_2d_game/06.heads_up_display.html"
+    },
+    {
+      "title": "Finishing up — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/getting_started/first_2d_game/07.finishing-up.html"
+    },
+    {
+      "title": "Your first 3D game — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/getting_started/first_3d_game/index.html"
+    },
+    {
+      "title": "Setting up the game area — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/getting_started/first_3d_game/01.game_setup.html"
+    },
+    {
+      "title": "Player scene and input actions — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/getting_started/first_3d_game/02.player_input.html"
+    },
+    {
+      "title": "Moving the player with code — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/getting_started/first_3d_game/03.player_movement_code.html"
+    },
+    {
+      "title": "Designing the mob scene — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/getting_started/first_3d_game/04.mob_scene.html"
+    },
+    {
+      "title": "Spawning monsters — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/getting_started/first_3d_game/05.spawning_mobs.html"
+    },
+    {
+      "title": "Jumping and squashing monsters — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/getting_started/first_3d_game/06.jump_and_squash.html"
+    },
+    {
+      "title": "Killing the player — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/getting_started/first_3d_game/07.killing_player.html"
+    },
+    {
+      "title": "Score and replay — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/getting_started/first_3d_game/08.score_and_replay.html"
+    },
+    {
+      "title": "Character animation — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/getting_started/first_3d_game/09.adding_animations.html"
+    },
+    {
+      "title": "Going further — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/getting_started/first_3d_game/going_further.html"
+    },
+    {
+      "title": "Best practices — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/best_practices/index.html"
+    },
+    {
+      "title": "Introduction — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/best_practices/introduction_best_practices.html"
+    },
+    {
+      "title": "Applying object-oriented principles in Godot — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/best_practices/what_are_godot_classes.html"
+    },
+    {
+      "title": "Scene organization — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/best_practices/scene_organization.html"
+    },
+    {
+      "title": "When to use scenes versus scripts — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/best_practices/scenes_versus_scripts.html"
+    },
+    {
+      "title": "Autoloads versus regular nodes — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/best_practices/autoloads_versus_internal_nodes.html"
+    },
+    {
+      "title": "When and how to avoid using nodes for everything — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/best_practices/node_alternatives.html"
+    },
+    {
+      "title": "Godot interfaces — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/best_practices/godot_interfaces.html"
+    },
+    {
+      "title": "Godot notifications — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/best_practices/godot_notifications.html"
+    },
+    {
+      "title": "Data preferences — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/best_practices/data_preferences.html"
+    },
+    {
+      "title": "Logic preferences — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/best_practices/logic_preferences.html"
+    },
+    {
+      "title": "Project organization — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/best_practices/project_organization.html"
+    },
+    {
+      "title": "Version control systems — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/best_practices/version_control_systems.html"
+    },
+    {
+      "title": "Troubleshooting — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/troubleshooting.html"
+    },
+    {
+      "title": "Editor introduction — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/editor/index.html"
+    },
+    {
+      "title": "Using the Project Manager — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/editor/project_manager.html"
+    },
+    {
+      "title": "Inspector Dock — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/editor/inspector_dock.html"
+    },
+    {
+      "title": "Project Settings — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/editor/project_settings.html"
+    },
+    {
+      "title": "Script Editor — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/editor/script_editor.html"
+    },
+    {
+      "title": "Default editor shortcuts — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/editor/default_key_mapping.html"
+    },
+    {
+      "title": "Customizing the interface — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/editor/customizing_editor.html"
+    },
+    {
+      "title": "Using the XR editor — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/editor/using_the_xr_editor.html"
+    },
+    {
+      "title": "Using the Android editor — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/editor/using_the_android_editor.html"
+    },
+    {
+      "title": "Using the Web editor — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/editor/using_the_web_editor.html"
+    },
+    {
+      "title": "Command line tutorial — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/editor/command_line_tutorial.html"
+    },
+    {
+      "title": "Using an external text editor — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/editor/external_editor.html"
+    },
+    {
+      "title": "Using the engine compilation configuration editor — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/editor/using_engine_compilation_configuration_editor.html"
+    },
+    {
+      "title": "Managing editor features — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/editor/managing_editor_features.html"
+    },
+    {
+      "title": "Migrating to a new version — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/migrating/index.html"
+    },
+    {
+      "title": "Upgrading from Godot 3 to Godot 4 — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/migrating/upgrading_to_godot_4.html"
+    },
+    {
+      "title": "Upgrading from Godot 4.0 to Godot 4.1 — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/migrating/upgrading_to_godot_4.1.html"
+    },
+    {
+      "title": "Upgrading from Godot 4.1 to Godot 4.2 — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/migrating/upgrading_to_godot_4.2.html"
+    },
+    {
+      "title": "Upgrading from Godot 4.2 to Godot 4.3 — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/migrating/upgrading_to_godot_4.3.html"
+    },
+    {
+      "title": "Upgrading from Godot 4.3 to Godot 4.4 — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/migrating/upgrading_to_godot_4.4.html"
+    },
+    {
+      "title": "Upgrading from Godot 4.4 to Godot 4.5 — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/migrating/upgrading_to_godot_4.5.html"
+    },
+    {
+      "title": "Introduction to 2D — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/2d/introduction_to_2d.html"
+    },
+    {
+      "title": "Canvas layers — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/2d/canvas_layers.html"
+    },
+    {
+      "title": "Viewport and canvas transforms — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/2d/2d_transforms.html"
+    },
+    {
+      "title": "2D lights and shadows — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/2d/2d_lights_and_shadows.html"
+    },
+    {
+      "title": "2D meshes — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/2d/2d_meshes.html"
+    },
+    {
+      "title": "2D sprite animation — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/2d/2d_sprite_animation.html"
+    },
+    {
+      "title": "2D particle systems — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/2d/particle_systems_2d.html"
+    },
+    {
+      "title": "ParticleProcessMaterial 2D Usage — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/2d/particle_process_material_2d.html"
+    },
+    {
+      "title": "2D antialiasing — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/2d/2d_antialiasing.html"
+    },
+    {
+      "title": "Custom drawing in 2D — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/2d/custom_drawing_in_2d.html"
+    },
+    {
+      "title": "2D Parallax — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/2d/2d_parallax.html"
+    },
+    {
+      "title": "2D movement overview — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/2d/2d_movement.html"
+    },
+    {
+      "title": "Using TileSets — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/2d/using_tilesets.html"
+    },
+    {
+      "title": "Using TileMaps — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/2d/using_tilemaps.html"
+    },
+    {
+      "title": "Introduction to 3D — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/introduction_to_3d.html"
+    },
+    {
+      "title": "Using 3D transforms — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/using_transforms.html"
+    },
+    {
+      "title": "Procedural geometry — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/procedural_geometry/index.html"
+    },
+    {
+      "title": "Using the ArrayMesh — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/procedural_geometry/arraymesh.html"
+    },
+    {
+      "title": "Using the MeshDataTool — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/procedural_geometry/meshdatatool.html"
+    },
+    {
+      "title": "Using the SurfaceTool — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/procedural_geometry/surfacetool.html"
+    },
+    {
+      "title": "Using ImmediateMesh — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/procedural_geometry/immediatemesh.html"
+    },
+    {
+      "title": "3D text — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/3d_text.html"
+    },
+    {
+      "title": "3D rendering limitations — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/3d_rendering_limitations.html"
+    },
+    {
+      "title": "Standard Material 3D and ORM Material 3D — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/standard_material_3d.html"
+    },
+    {
+      "title": "3D lights and shadows — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/lights_and_shadows.html"
+    },
+    {
+      "title": "Using decals — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/using_decals.html"
+    },
+    {
+      "title": "Physical light and camera units — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/physical_light_and_camera_units.html"
+    },
+    {
+      "title": "Particle systems (3D) — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/particles/index.html"
+    },
+    {
+      "title": "Creating a 3D particle system — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/particles/creating_a_3d_particle_system.html"
+    },
+    {
+      "title": "3D Particle system properties — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/particles/properties.html"
+    },
+    {
+      "title": "Process material properties — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/particles/process_material_properties.html"
+    },
+    {
+      "title": "Particle sub-emitters — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/particles/subemitters.html"
+    },
+    {
+      "title": "3D Particle trails — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/particles/trails.html"
+    },
+    {
+      "title": "Particle turbulence — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/particles/turbulence.html"
+    },
+    {
+      "title": "3D Particle attractors — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/particles/attractors.html"
+    },
+    {
+      "title": "3D Particle collisions — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/particles/collision.html"
+    },
+    {
+      "title": "Complex emission shapes — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/particles/complex_shapes.html"
+    },
+    {
+      "title": "High dynamic range lighting — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/high_dynamic_range.html"
+    },
+    {
+      "title": "Global illumination — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/global_illumination/index.html"
+    },
+    {
+      "title": "Introduction to global illumination — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/global_illumination/introduction_to_global_illumination.html"
+    },
+    {
+      "title": "Using Voxel global illumination — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/global_illumination/using_voxel_gi.html"
+    },
+    {
+      "title": "Signed distance field global illumination (SDFGI) — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/global_illumination/using_sdfgi.html"
+    },
+    {
+      "title": "Using Lightmap global illumination — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/global_illumination/using_lightmap_gi.html"
+    },
+    {
+      "title": "Reflection probes — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/global_illumination/reflection_probes.html"
+    },
+    {
+      "title": "Faking global illumination — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/global_illumination/faking_global_illumination.html"
+    },
+    {
+      "title": "Environment and post-processing — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/environment_and_post_processing.html"
+    },
+    {
+      "title": "Volumetric fog and fog volumes — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/volumetric_fog.html"
+    },
+    {
+      "title": "3D antialiasing — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/3d_antialiasing.html"
+    },
+    {
+      "title": "Using MultiMeshInstance3D — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/using_multi_mesh_instance.html"
+    },
+    {
+      "title": "Mesh level of detail (LOD) — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/mesh_lod.html"
+    },
+    {
+      "title": "Visibility ranges (HLOD) — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/visibility_ranges.html"
+    },
+    {
+      "title": "Occlusion culling — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/occlusion_culling.html"
+    },
+    {
+      "title": "Resolution scaling — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/resolution_scaling.html"
+    },
+    {
+      "title": "Variable rate shading — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/variable_rate_shading.html"
+    },
+    {
+      "title": "Prototyping levels with CSG — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/csg_tools.html"
+    },
+    {
+      "title": "Using GridMaps — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/using_gridmaps.html"
+    },
+    {
+      "title": "Third-person camera with spring arm — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/spring_arm.html"
+    },
+    {
+      "title": "Introduction to the animation features — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/animation/introduction.html"
+    },
+    {
+      "title": "Animation Track types — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/animation/animation_track_types.html"
+    },
+    {
+      "title": "Cutout animation — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/animation/cutout_animation.html"
+    },
+    {
+      "title": "2D skeletons — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/animation/2d_skeletons.html"
+    },
+    {
+      "title": "Using AnimationTree — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/animation/animation_tree.html"
+    },
+    {
+      "title": "Playing videos — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/animation/playing_videos.html"
+    },
+    {
+      "title": "Creating movies — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/animation/creating_movies.html"
+    },
+    {
+      "title": "Assets pipeline — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/assets_pipeline/index.html"
+    },
+    {
+      "title": "Import process — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/assets_pipeline/import_process.html"
+    },
+    {
+      "title": "Importing images — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/assets_pipeline/importing_images.html"
+    },
+    {
+      "title": "Importing audio samples — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/assets_pipeline/importing_audio_samples.html"
+    },
+    {
+      "title": "Importing translations — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/assets_pipeline/importing_translations.html"
+    },
+    {
+      "title": "Importing 3D scenes — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/assets_pipeline/importing_3d_scenes/index.html"
+    },
+    {
+      "title": "Available 3D formats — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/assets_pipeline/importing_3d_scenes/available_formats.html"
+    },
+    {
+      "title": "Model export considerations — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/assets_pipeline/importing_3d_scenes/model_export_considerations.html"
+    },
+    {
+      "title": "Node type customization using name suffixes — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/assets_pipeline/importing_3d_scenes/node_type_customization.html"
+    },
+    {
+      "title": "Import configuration — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/assets_pipeline/importing_3d_scenes/import_configuration.html"
+    },
+    {
+      "title": "Advanced Import Settings — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/assets_pipeline/importing_3d_scenes/advanced_import_settings.html"
+    },
+    {
+      "title": "Retargeting 3D Skeletons — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/assets_pipeline/retargeting_3d_skeletons.html"
+    },
+    {
+      "title": "Exporting 3D scenes — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/assets_pipeline/exporting_3d_scenes.html"
+    },
+    {
+      "title": "Blender ESCN exporter — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/assets_pipeline/escn_exporter/index.html"
+    },
+    {
+      "title": "Audio — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/audio/index.html"
+    },
+    {
+      "title": "Audio buses — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/audio/audio_buses.html"
+    },
+    {
+      "title": "Audio effects — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/audio/audio_effects.html"
+    },
+    {
+      "title": "Audio streams — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/audio/audio_streams.html"
+    },
+    {
+      "title": "Sync the gameplay with audio and music — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/audio/sync_with_audio.html"
+    },
+    {
+      "title": "Recording with microphone — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/audio/recording_with_microphone.html"
+    },
+    {
+      "title": "Text to speech — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/audio/text_to_speech.html"
+    },
+    {
+      "title": "Export — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/export/index.html"
+    },
+    {
+      "title": "Exporting projects — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/export/exporting_projects.html"
+    },
+    {
+      "title": "Exporting packs, patches, and mods — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/export/exporting_pcks.html"
+    },
+    {
+      "title": "Feature tags — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/export/feature_tags.html"
+    },
+    {
+      "title": "Exporting for Windows — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/export/exporting_for_windows.html"
+    },
+    {
+      "title": "Exporting for Linux — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/export/exporting_for_linux.html"
+    },
+    {
+      "title": "Exporting for macOS — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/export/exporting_for_macos.html"
+    },
+    {
+      "title": "Exporting for Android — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/export/exporting_for_android.html"
+    },
+    {
+      "title": "Exporting for iOS — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/export/exporting_for_ios.html"
+    },
+    {
+      "title": "Exporting for visionOS — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/export/exporting_for_visionos.html"
+    },
+    {
+      "title": "Exporting for the Web — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/export/exporting_for_web.html"
+    },
+    {
+      "title": "Manually changing application icon for Windows — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/export/changing_application_icon_for_windows.html"
+    },
+    {
+      "title": "Running Godot apps on macOS — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/export/running_on_macos.html"
+    },
+    {
+      "title": "Gradle builds for Android — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/export/android_gradle_build.html"
+    },
+    {
+      "title": "One-click deploy — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/export/one-click_deploy.html"
+    },
+    {
+      "title": "Exporting for dedicated servers — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/export/exporting_for_dedicated_servers.html"
+    },
+    {
+      "title": "File and data I/O — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/io/index.html"
+    },
+    {
+      "title": "Background loading — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/io/background_loading.html"
+    },
+    {
+      "title": "File paths in Godot projects — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/io/data_paths.html"
+    },
+    {
+      "title": "Saving games — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/io/saving_games.html"
+    },
+    {
+      "title": "Runtime file loading and saving — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/io/runtime_file_loading_and_saving.html"
+    },
+    {
+      "title": "Binary serialization API — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/io/binary_serialization_api.html"
+    },
+    {
+      "title": "Internationalization — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/i18n/index.html"
+    },
+    {
+      "title": "Internationalizing games — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/i18n/internationalizing_games.html"
+    },
+    {
+      "title": "Localization using spreadsheets — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/i18n/localization_using_spreadsheets.html"
+    },
+    {
+      "title": "Localization using gettext (PO files) — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/i18n/localization_using_gettext.html"
+    },
+    {
+      "title": "Locale codes — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/i18n/locales.html"
+    },
+    {
+      "title": "Pseudolocalization — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/i18n/pseudolocalization.html"
+    },
+    {
+      "title": "Input handling — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/inputs/index.html"
+    },
+    {
+      "title": "Using InputEvent — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/inputs/inputevent.html"
+    },
+    {
+      "title": "Input examples — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/inputs/input_examples.html"
+    },
+    {
+      "title": "Mouse and input coordinates — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/inputs/mouse_and_input_coordinates.html"
+    },
+    {
+      "title": "Customizing the mouse cursor — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/inputs/custom_mouse_cursor.html"
+    },
+    {
+      "title": "Controllers, gamepads, and joysticks — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/inputs/controllers_gamepads_joysticks.html"
+    },
+    {
+      "title": "Handling quit requests — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/inputs/handling_quit_requests.html"
+    },
+    {
+      "title": "Math — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/math/index.html"
+    },
+    {
+      "title": "Vector math — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/math/vector_math.html"
+    },
+    {
+      "title": "Advanced vector math — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/math/vectors_advanced.html"
+    },
+    {
+      "title": "Matrices and transforms — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/math/matrices_and_transforms.html"
+    },
+    {
+      "title": "Interpolation — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/math/interpolation.html"
+    },
+    {
+      "title": "Beziers, curves and paths — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/math/beziers_and_curves.html"
+    },
+    {
+      "title": "Random number generation — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/math/random_number_generation.html"
+    },
+    {
+      "title": "Navigation — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/navigation/index.html"
+    },
+    {
+      "title": "2D navigation overview — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_introduction_2d.html"
+    },
+    {
+      "title": "3D navigation overview — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_introduction_3d.html"
+    },
+    {
+      "title": "Using NavigationServer — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_using_navigationservers.html"
+    },
+    {
+      "title": "Using NavigationMaps — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_using_navigationmaps.html"
+    },
+    {
+      "title": "Using NavigationRegions — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_using_navigationregions.html"
+    },
+    {
+      "title": "Using navigation meshes — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_using_navigationmeshes.html"
+    },
+    {
+      "title": "Using NavigationPaths — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_using_navigationpaths.html"
+    },
+    {
+      "title": "Using NavigationPathQueryObjects — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_using_navigationpathqueryobjects.html"
+    },
+    {
+      "title": "Using NavigationAgents — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_using_navigationagents.html"
+    },
+    {
+      "title": "Using NavigationObstacles — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_using_navigationobstacles.html"
+    },
+    {
+      "title": "Using NavigationLinks — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_using_navigationlinks.html"
+    },
+    {
+      "title": "Using NavigationLayers — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_using_navigationlayers.html"
+    },
+    {
+      "title": "Navigation debug tools — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_debug_tools.html"
+    },
+    {
+      "title": "Connecting navigation meshes — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_connecting_navmesh.html"
+    },
+    {
+      "title": "Support different actor types — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_different_actor_types.html"
+    },
+    {
+      "title": "Support different actor locomotion — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_different_actor_locomotion.html"
+    },
+    {
+      "title": "Support different actor area access — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_different_actor_area_access.html"
+    },
+    {
+      "title": "Optimizing Navigation Performance — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_optimizing_performance.html"
+    },
+    {
+      "title": "Networking — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/networking/index.html"
+    },
+    {
+      "title": "High-level multiplayer — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/networking/high_level_multiplayer.html"
+    },
+    {
+      "title": "Making HTTP requests — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/networking/http_request_class.html"
+    },
+    {
+      "title": "HTTP client class — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/networking/http_client_class.html"
+    },
+    {
+      "title": "TLS/SSL certificates — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/networking/ssl_certificates.html"
+    },
+    {
+      "title": "Using WebSockets — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/networking/websocket.html"
+    },
+    {
+      "title": "WebRTC — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/networking/webrtc.html"
+    },
+    {
+      "title": "Performance — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/performance/index.html"
+    },
+    {
+      "title": "General optimization tips — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/performance/general_optimization.html"
+    },
+    {
+      "title": "Optimization using Servers — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/performance/using_servers.html"
+    },
+    {
+      "title": "CPU optimization — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/performance/cpu_optimization.html"
+    },
+    {
+      "title": "GPU optimization — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/performance/gpu_optimization.html"
+    },
+    {
+      "title": "Optimization using MultiMeshes — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/performance/using_multimesh.html"
+    },
+    {
+      "title": "Reducing stutter from shader (pipeline) compilations — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/performance/pipeline_compilations.html"
+    },
+    {
+      "title": "Optimizing 3D performance — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/performance/optimizing_3d_performance.html"
+    },
+    {
+      "title": "Animating thousands of objects — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/performance/vertex_animation/index.html"
+    },
+    {
+      "title": "Animating thousands of fish with MultiMeshInstance3D — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/performance/vertex_animation/animating_thousands_of_fish.html"
+    },
+    {
+      "title": "Controlling thousands of fish with Particles — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/performance/vertex_animation/controlling_thousands_of_fish.html"
+    },
+    {
+      "title": "Using multiple threads — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/performance/using_multiple_threads.html"
+    },
+    {
+      "title": "Thread-safe APIs — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/performance/thread_safe_apis.html"
+    },
+    {
+      "title": "Physics introduction — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/physics/physics_introduction.html"
+    },
+    {
+      "title": "Using Jolt Physics — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/physics/using_jolt_physics.html"
+    },
+    {
+      "title": "Using RigidBody — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/physics/rigid_body.html"
+    },
+    {
+      "title": "Using Area2D — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/physics/using_area_2d.html"
+    },
+    {
+      "title": "Using CharacterBody2D/3D — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/physics/using_character_body_2d.html"
+    },
+    {
+      "title": "Ray-casting — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/physics/ray-casting.html"
+    },
+    {
+      "title": "Ragdoll system — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/physics/ragdoll_system.html"
+    },
+    {
+      "title": "Kinematic character (2D) — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/physics/kinematic_character_2d.html"
+    },
+    {
+      "title": "Using SoftBody3D — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/physics/soft_body.html"
+    },
+    {
+      "title": "Collision shapes (2D) — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/physics/collision_shapes_2d.html"
+    },
+    {
+      "title": "Collision shapes (3D) — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/physics/collision_shapes_3d.html"
+    },
+    {
+      "title": "Large world coordinates — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/physics/large_world_coordinates.html"
+    },
+    {
+      "title": "Physics Interpolation — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/physics/interpolation/index.html"
+    },
+    {
+      "title": "Quick start guide — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/physics/interpolation/physics_interpolation_quick_start_guide.html"
+    },
+    {
+      "title": "Introduction — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/physics/interpolation/physics_interpolation_introduction.html"
+    },
+    {
+      "title": "Using physics interpolation — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/physics/interpolation/using_physics_interpolation.html"
+    },
+    {
+      "title": "Advanced physics interpolation — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/physics/interpolation/advanced_physics_interpolation.html"
+    },
+    {
+      "title": "2D and 3D physics interpolation — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/physics/interpolation/2d_and_3d_physics_interpolation.html"
+    },
+    {
+      "title": "Troubleshooting physics issues — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/physics/troubleshooting_physics_issues.html"
+    },
+    {
+      "title": "Platform-specific — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/platform/index.html"
+    },
+    {
+      "title": "Android — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/platform/android/index.html"
+    },
+    {
+      "title": "Godot Android library — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/platform/android/android_library.html"
+    },
+    {
+      "title": "Godot Android plugins — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/platform/android/android_plugin.html"
+    },
+    {
+      "title": "Android in-app purchases — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/platform/android/android_in_app_purchases.html"
+    },
+    {
+      "title": "Integrating with Android APIs — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/platform/android/javaclasswrapper_and_androidruntimeplugin.html"
+    },
+    {
+      "title": "iOS plugins — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/platform/ios/index.html"
+    },
+    {
+      "title": "Creating iOS plugins — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/platform/ios/ios_plugin.html"
+    },
+    {
+      "title": "Plugins for iOS — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/platform/ios/plugins_for_ios.html"
+    },
+    {
+      "title": "Web — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/platform/web/index.html"
+    },
+    {
+      "title": "The JavaScriptBridge singleton — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/platform/web/javascript_bridge.html"
+    },
+    {
+      "title": "HTML5 shell class reference — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/platform/web/html5_shell_classref.html"
+    },
+    {
+      "title": "Custom HTML page for Web export — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/platform/web/customizing_html5_shell.html"
+    },
+    {
+      "title": "Console support in Godot — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/platform/consoles.html"
+    },
+    {
+      "title": "Plugins — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/plugins/index.html"
+    },
+    {
+      "title": "Editor plugins — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/plugins/editor/index.html"
+    },
+    {
+      "title": "Installing plugins — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/plugins/editor/installing_plugins.html"
+    },
+    {
+      "title": "Making plugins — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/plugins/editor/making_plugins.html"
+    },
+    {
+      "title": "Making main screen plugins — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/plugins/editor/making_main_screen_plugins.html"
+    },
+    {
+      "title": "Import plugins — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/plugins/editor/import_plugins.html"
+    },
+    {
+      "title": "3D gizmo plugins — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/plugins/editor/3d_gizmos.html"
+    },
+    {
+      "title": "Inspector plugins — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/plugins/editor/inspector_plugins.html"
+    },
+    {
+      "title": "Visual Shader plugins — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/plugins/editor/visual_shader_plugins.html"
+    },
+    {
+      "title": "Running code in the editor — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/plugins/running_code_in_the_editor.html"
+    },
+    {
+      "title": "Rendering — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/rendering/index.html"
+    },
+    {
+      "title": "Overview of renderers — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/rendering/renderers.html"
+    },
+    {
+      "title": "Using Viewports — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/rendering/viewports.html"
+    },
+    {
+      "title": "Multiple resolutions — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/rendering/multiple_resolutions.html"
+    },
+    {
+      "title": "Fixing jitter, stutter and input lag — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/rendering/jitter_stutter.html"
+    },
+    {
+      "title": "The Compositor — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/rendering/compositor.html"
+    },
+    {
+      "title": "Scripting — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/index.html"
+    },
+    {
+      "title": "GDScript reference — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_basics.html"
+    },
+    {
+      "title": "GDScript: An introduction to dynamic languages — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_advanced.html"
+    },
+    {
+      "title": "GDScript exported properties — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_exports.html"
+    },
+    {
+      "title": "GDScript documentation comments — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_documentation_comments.html"
+    },
+    {
+      "title": "GDScript style guide — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_styleguide.html"
+    },
+    {
+      "title": "Static typing in GDScript — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/static_typing.html"
+    },
+    {
+      "title": "GDScript warning system — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/warning_system.html"
+    },
+    {
+      "title": "GDScript format strings — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_format_string.html"
+    },
+    {
+      "title": "C#/.NET — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/index.html"
+    },
+    {
+      "title": "C# basics — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/c_sharp_basics.html"
+    },
+    {
+      "title": "C# language features — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/c_sharp_features.html"
+    },
+    {
+      "title": "C# style guide — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/c_sharp_style_guide.html"
+    },
+    {
+      "title": "C# diagnostics — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/diagnostics/index.html"
+    },
+    {
+      "title": "GD0001: Missing partial modifier on declaration of type that derives from GodotObject — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/diagnostics/GD0001.html"
+    },
+    {
+      "title": "GD0002: Missing partial modifier on declaration of type which contains nested classes that derive from GodotObject — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/diagnostics/GD0002.html"
+    },
+    {
+      "title": "GD0003: Found multiple classes with the same name in the same script file — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/diagnostics/GD0003.html"
+    },
+    {
+      "title": "GD0101: The exported member is static — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/diagnostics/GD0101.html"
+    },
+    {
+      "title": "GD0102: The type of the exported member is not supported — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/diagnostics/GD0102.html"
+    },
+    {
+      "title": "GD0103: The exported member is read-only — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/diagnostics/GD0103.html"
+    },
+    {
+      "title": "GD0104: The exported property is write-only — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/diagnostics/GD0104.html"
+    },
+    {
+      "title": "GD0105: The exported property is an indexer — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/diagnostics/GD0105.html"
+    },
+    {
+      "title": "GD0106: The exported property is an explicit interface implementation — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/diagnostics/GD0106.html"
+    },
+    {
+      "title": "GD0107: Types not derived from Node should not export Node members — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/diagnostics/GD0107.html"
+    },
+    {
+      "title": "GD0108: The exported tool button is not in a tool class — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/diagnostics/GD0108.html"
+    },
+    {
+      "title": "GD0109: The '[ExportToolButton]' attribute cannot be used with another '[Export]' attribute — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/diagnostics/GD0109.html"
+    },
+    {
+      "title": "GD0110: The exported tool button is not a Callable — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/diagnostics/GD0110.html"
+    },
+    {
+      "title": "GD0111: The exported tool button must be an expression-bodied property — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/diagnostics/GD0111.html"
+    },
+    {
+      "title": "GD0201: The name of the delegate must end with 'EventHandler' — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/diagnostics/GD0201.html"
+    },
+    {
+      "title": "GD0202: The parameter of the delegate signature of the signal is not supported — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/diagnostics/GD0202.html"
+    },
+    {
+      "title": "GD0203: The delegate signature of the signal must return void — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/diagnostics/GD0203.html"
+    },
+    {
+      "title": "GD0301: The generic type argument must be a Variant compatible type — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/diagnostics/GD0301.html"
+    },
+    {
+      "title": "GD0302: The generic type parameter must be annotated with the '[MustBeVariant]' attribute — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/diagnostics/GD0302.html"
+    },
+    {
+      "title": "GD0303: The parent symbol of a type argument that must be Variant compatible was not handled — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/diagnostics/GD0303.html"
+    },
+    {
+      "title": "GD0401: The class must derive from Godot.GodotObject or a derived class — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/diagnostics/GD0401.html"
+    },
+    {
+      "title": "GD0402: The class must not be generic — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/diagnostics/GD0402.html"
+    },
+    {
+      "title": "C# API differences to GDScript — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/c_sharp_differences.html"
+    },
+    {
+      "title": "C# collections — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/c_sharp_collections.html"
+    },
+    {
+      "title": "C# Variant — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/c_sharp_variant.html"
+    },
+    {
+      "title": "C# signals — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/c_sharp_signals.html"
+    },
+    {
+      "title": "C# exported properties — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/c_sharp_exports.html"
+    },
+    {
+      "title": "C# global classes — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/c_sharp_global_classes.html"
+    },
+    {
+      "title": "C++ (godot-cpp) — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/cpp/index.html"
+    },
+    {
+      "title": "About godot-cpp — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/cpp/about_godot_cpp.html"
+    },
+    {
+      "title": "Getting started — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/cpp/gdextension_cpp_example.html"
+    },
+    {
+      "title": "Adding documentation — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/cpp/gdextension_docs_system.html"
+    },
+    {
+      "title": "Other languages — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/other_languages.html"
+    },
+    {
+      "title": "The GDExtension system — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/gdextension/index.html"
+    },
+    {
+      "title": "What is GDExtension? — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/gdextension/what_is_gdextension.html"
+    },
+    {
+      "title": "The .gdextension file — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/gdextension/gdextension_file.html"
+    },
+    {
+      "title": "GDExtension C example — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/gdextension/gdextension_c_example.html"
+    },
+    {
+      "title": "How to read the Godot API — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/how_to_read_the_godot_api.html"
+    },
+    {
+      "title": "Debug — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/debug/index.html"
+    },
+    {
+      "title": "Overview of debugging tools — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/debug/overview_of_debugging_tools.html"
+    },
+    {
+      "title": "Output panel — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/debug/output_panel.html"
+    },
+    {
+      "title": "Debugger panel — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/debug/debugger_panel.html"
+    },
+    {
+      "title": "The Profiler — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/debug/the_profiler.html"
+    },
+    {
+      "title": "Custom performance monitors — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/debug/custom_performance_monitors.html"
+    },
+    {
+      "title": "Idle and Physics Processing — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/idle_and_physics_processing.html"
+    },
+    {
+      "title": "Groups — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/groups.html"
+    },
+    {
+      "title": "Nodes and scene instances — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/nodes_and_scene_instances.html"
+    },
+    {
+      "title": "Overridable functions — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/overridable_functions.html"
+    },
+    {
+      "title": "Cross-language scripting — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/cross_language_scripting.html"
+    },
+    {
+      "title": "Creating script templates — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/creating_script_templates.html"
+    },
+    {
+      "title": "Evaluating expressions — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/evaluating_expressions.html"
+    },
+    {
+      "title": "Change scenes manually — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/change_scenes_manually.html"
+    },
+    {
+      "title": "Instancing with signals — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/instancing_with_signals.html"
+    },
+    {
+      "title": "Pausing games and process mode — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/pausing_games.html"
+    },
+    {
+      "title": "File system — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/filesystem.html"
+    },
+    {
+      "title": "Resources — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/resources.html"
+    },
+    {
+      "title": "Singletons (Autoload) — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/singletons_autoload.html"
+    },
+    {
+      "title": "Using SceneTree — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/scene_tree.html"
+    },
+    {
+      "title": "Scene Unique Nodes — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/scene_unique_nodes.html"
+    },
+    {
+      "title": "Logging — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/logging.html"
+    },
+    {
+      "title": "Shaders — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/shaders/index.html"
+    },
+    {
+      "title": "Introduction to shaders — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/shaders/introduction_to_shaders.html"
+    },
+    {
+      "title": "Shading reference — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/shaders/shader_reference/index.html"
+    },
+    {
+      "title": "Shading language — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/shaders/shader_reference/shading_language.html"
+    },
+    {
+      "title": "Built-in functions — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/shaders/shader_reference/shader_functions.html"
+    },
+    {
+      "title": "Shader preprocessor — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/shaders/shader_reference/shader_preprocessor.html"
+    },
+    {
+      "title": "Spatial shaders — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/shaders/shader_reference/spatial_shader.html"
+    },
+    {
+      "title": "CanvasItem shaders — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/shaders/shader_reference/canvas_item_shader.html"
+    },
+    {
+      "title": "Particle shaders — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/shaders/shader_reference/particle_shader.html"
+    },
+    {
+      "title": "Sky shaders — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/shaders/shader_reference/sky_shader.html"
+    },
+    {
+      "title": "Fog shaders — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/shaders/shader_reference/fog_shader.html"
+    },
+    {
+      "title": "Your first shader — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/shaders/your_first_shader/index.html"
+    },
+    {
+      "title": "Your first 2D shader — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/shaders/your_first_shader/your_first_2d_shader.html"
+    },
+    {
+      "title": "Your first 3D shader — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/shaders/your_first_shader/your_first_3d_shader.html"
+    },
+    {
+      "title": "Your second 3D shader — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/shaders/your_first_shader/your_second_3d_shader.html"
+    },
+    {
+      "title": "Using VisualShaders — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/shaders/visual_shaders.html"
+    },
+    {
+      "title": "Using compute shaders — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/shaders/compute_shaders.html"
+    },
+    {
+      "title": "Screen-reading shaders — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/shaders/screen-reading_shaders.html"
+    },
+    {
+      "title": "Converting GLSL to Godot shaders — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/shaders/converting_glsl_to_godot_shaders.html"
+    },
+    {
+      "title": "Shaders style guide — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/shaders/shaders_style_guide.html"
+    },
+    {
+      "title": "Using a SubViewport as a texture — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/shaders/using_viewport_as_texture.html"
+    },
+    {
+      "title": "Custom post-processing — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/shaders/custom_postprocessing.html"
+    },
+    {
+      "title": "Advanced post-processing — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/shaders/advanced_postprocessing.html"
+    },
+    {
+      "title": "Making trees — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/shaders/making_trees.html"
+    },
+    {
+      "title": "User interface (UI) — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/ui/index.html"
+    },
+    {
+      "title": "Size and anchors — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/ui/size_and_anchors.html"
+    },
+    {
+      "title": "Using Containers — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/ui/gui_containers.html"
+    },
+    {
+      "title": "Custom GUI controls — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/ui/custom_gui_controls.html"
+    },
+    {
+      "title": "Keyboard/Controller Navigation and Focus — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/ui/gui_navigation.html"
+    },
+    {
+      "title": "Control node gallery — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/ui/control_node_gallery.html"
+    },
+    {
+      "title": "Introduction to GUI skinning — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/ui/gui_skinning.html"
+    },
+    {
+      "title": "Using the theme editor — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/ui/gui_using_theme_editor.html"
+    },
+    {
+      "title": "Theme type variations — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/ui/gui_theme_type_variations.html"
+    },
+    {
+      "title": "Using Fonts — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/ui/gui_using_fonts.html"
+    },
+    {
+      "title": "BBCode in RichTextLabel — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/ui/bbcode_in_richtextlabel.html"
+    },
+    {
+      "title": "XR — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/xr/index.html"
+    },
+    {
+      "title": "Setting up XR — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/xr/setting_up_xr.html"
+    },
+    {
+      "title": "Deploying to Android — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/xr/deploying_to_android.html"
+    },
+    {
+      "title": "A better XR start script — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/xr/a_better_xr_start_script.html"
+    },
+    {
+      "title": "AR / Passthrough — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/xr/ar_passthrough.html"
+    },
+    {
+      "title": "Where to go from here — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/xr/xr_next_steps.html"
+    },
+    {
+      "title": "OpenXR Settings — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/xr/openxr_settings.html"
+    },
+    {
+      "title": "The XR action map — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/xr/xr_action_map.html"
+    },
+    {
+      "title": "Room scale in XR — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/xr/xr_room_scale.html"
+    },
+    {
+      "title": "XR full screen effects — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/xr/xr_full_screen_effects.html"
+    },
+    {
+      "title": "OpenXR composition layers — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/xr/openxr_composition_layers.html"
+    },
+    {
+      "title": "OpenXR hand tracking — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/xr/openxr_hand_tracking.html"
+    },
+    {
+      "title": "OpenXR body tracking — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/xr/openxr_body_tracking.html"
+    },
+    {
+      "title": "OpenXR Render Models — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/xr/openxr_render_models.html"
+    },
+    {
+      "title": "Introducing XR tools — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/xr/introducing_xr_tools.html"
+    },
+    {
+      "title": "Basic XR Locomotion — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/xr/basic_xr_locomotion.html"
+    },
+    {
+      "title": "@GDScript — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html"
+    },
+    {
+      "title": "@GlobalScope — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_%40globalscope.html"
+    },
+    {
+      "title": "Node — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_node.html"
+    },
+    {
+      "title": "AcceptDialog — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_acceptdialog.html"
+    },
+    {
+      "title": "AimModifier3D — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_aimmodifier3d.html"
+    },
+    {
+      "title": "AnimatableBody2D — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_animatablebody2d.html"
+    },
+    {
+      "title": "AnimatableBody3D — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_animatablebody3d.html"
+    },
+    {
+      "title": "AnimatedSprite2D — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_animatedsprite2d.html"
+    },
+    {
+      "title": "AnimatedSprite3D — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_animatedsprite3d.html"
+    },
+    {
+      "title": "AnimationMixer — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_animationmixer.html"
+    },
+    {
+      "title": "AnimationPlayer — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_animationplayer.html"
+    },
+    {
+      "title": "AnimationTree — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_animationtree.html"
+    },
+    {
+      "title": "Area2D — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_area2d.html"
+    },
+    {
+      "title": "Area3D — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_area3d.html"
+    },
+    {
+      "title": "AspectRatioContainer — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_aspectratiocontainer.html"
+    },
+    {
+      "title": "AudioListener2D — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_audiolistener2d.html"
+    },
+    {
+      "title": "AudioListener3D — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_audiolistener3d.html"
+    },
+    {
+      "title": "AudioStreamPlayer — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html"
+    },
+    {
+      "title": "AudioStreamPlayer2D — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer2d.html"
+    },
+    {
+      "title": "AudioStreamPlayer3D — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer3d.html"
+    },
+    {
+      "title": "BackBufferCopy — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_backbuffercopy.html"
+    },
+    {
+      "title": "BaseButton — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_basebutton.html"
+    },
+    {
+      "title": "Bone2D — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_bone2d.html"
+    },
+    {
+      "title": "BoneAttachment3D — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_boneattachment3d.html"
+    },
+    {
+      "title": "BoneConstraint3D — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_boneconstraint3d.html"
+    },
+    {
+      "title": "BoxContainer — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_boxcontainer.html"
+    },
+    {
+      "title": "Button — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_button.html"
+    },
+    {
+      "title": "Camera2D — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_camera2d.html"
+    },
+    {
+      "title": "Camera3D — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_camera3d.html"
+    },
+    {
+      "title": "CanvasGroup — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_canvasgroup.html"
+    },
+    {
+      "title": "CanvasItem — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_canvasitem.html"
+    },
+    {
+      "title": "CanvasLayer — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_canvaslayer.html"
+    },
+    {
+      "title": "CanvasModulate — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_canvasmodulate.html"
+    },
+    {
+      "title": "CenterContainer — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_centercontainer.html"
+    },
+    {
+      "title": "CharacterBody2D — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_characterbody2d.html"
+    },
+    {
+      "title": "CharacterBody3D — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_characterbody3d.html"
+    },
+    {
+      "title": "CheckBox — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_checkbox.html"
+    },
+    {
+      "title": "CheckButton — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_checkbutton.html"
+    },
+    {
+      "title": "CodeEdit — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_codeedit.html"
+    },
+    {
+      "title": "CollisionObject2D — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_collisionobject2d.html"
+    },
+    {
+      "title": "CollisionObject3D — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_collisionobject3d.html"
+    },
+    {
+      "title": "CollisionPolygon2D — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_collisionpolygon2d.html"
+    },
+    {
+      "title": "CollisionPolygon3D — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_collisionpolygon3d.html"
+    },
+    {
+      "title": "CollisionShape2D — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_collisionshape2d.html"
+    },
+    {
+      "title": "CollisionShape3D — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_collisionshape3d.html"
+    },
+    {
+      "title": "ColorPicker — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_colorpicker.html"
+    },
+    {
+      "title": "ColorPickerButton — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_colorpickerbutton.html"
+    },
+    {
+      "title": "ColorRect — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_colorrect.html"
+    },
+    {
+      "title": "ConeTwistJoint3D — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_conetwistjoint3d.html"
+    },
+    {
+      "title": "ConfirmationDialog — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_confirmationdialog.html"
+    },
+    {
+      "title": "Container — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_container.html"
+    },
+    {
+      "title": "Control — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_control.html"
+    },
+    {
+      "title": "ConvertTransformModifier3D — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_converttransformmodifier3d.html"
+    },
+    {
+      "title": "CopyTransformModifier3D — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_copytransformmodifier3d.html"
+    },
+    {
+      "title": "CPUParticles2D — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_cpuparticles2d.html"
+    },
+    {
+      "title": "CPUParticles3D — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_cpuparticles3d.html"
+    },
+    {
+      "title": "CSGBox3D — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_csgbox3d.html"
+    },
+    {
+      "title": "CSGCombiner3D — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_csgcombiner3d.html"
+    },
+    {
+      "title": "CSGCylinder3D — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_csgcylinder3d.html"
+    },
+    {
+      "title": "CSGMesh3D — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_csgmesh3d.html"
+    },
+    {
+      "title": "CSGPolygon3D — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_csgpolygon3d.html"
+    },
+    {
+      "title": "CSGPrimitive3D — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_csgprimitive3d.html"
+    },
+    {
+      "title": "CSGShape3D — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_csgshape3d.html"
+    },
+    {
+      "title": "CSGSphere3D — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_csgsphere3d.html"
+    },
+    {
+      "title": "CSGTorus3D — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_csgtorus3d.html"
+    },
+    {
+      "title": "DampedSpringJoint2D — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_dampedspringjoint2d.html"
+    },
+    {
+      "title": "Decal — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_decal.html"
+    },
+    {
+      "title": "DirectionalLight2D — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_directionallight2d.html"
+    },
+    {
+      "title": "DirectionalLight3D — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_directionallight3d.html"
+    },
+    {
+      "title": "EditorCommandPalette — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_editorcommandpalette.html"
+    },
+    {
+      "title": "EditorFileDialog — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_editorfiledialog.html"
+    },
+    {
+      "title": "EditorFileSystem — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_editorfilesystem.html"
+    },
+    {
+      "title": "EditorInspector — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_editorinspector.html"
+    },
+    {
+      "title": "EditorPlugin — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_editorplugin.html"
+    },
+    {
+      "title": "EditorProperty — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_editorproperty.html"
+    },
+    {
+      "title": "EditorResourcePicker — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_editorresourcepicker.html"
+    },
+    {
+      "title": "EditorResourcePreview — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_editorresourcepreview.html"
+    },
+    {
+      "title": "EditorScriptPicker — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_editorscriptpicker.html"
+    },
+    {
+      "title": "EditorSpinSlider — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_editorspinslider.html"
+    },
+    {
+      "title": "EditorToaster — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_editortoaster.html"
+    },
+    {
+      "title": "FileDialog — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_filedialog.html"
+    },
+    {
+      "title": "FileSystemDock — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_filesystemdock.html"
+    },
+    {
+      "title": "FlowContainer — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_flowcontainer.html"
+    },
+    {
+      "title": "FogVolume — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_fogvolume.html"
+    },
+    {
+      "title": "FoldableContainer — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_foldablecontainer.html"
+    },
+    {
+      "title": "Generic6DOFJoint3D — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_generic6dofjoint3d.html"
+    }
+  ]
+}
